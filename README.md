@@ -10,7 +10,7 @@ Cross-desk backtesting and pricing engine built for exotic equity derivatives (A
 ## 🌟 Key Features
 - **Exotic Products Pricer**: Fast Monte Carlo simulation engine for Phoenix Autocalls with early redemption observations and capital protection barriers.
 - **Vectorized Backtester**: Accelerated option pricing pipelines cutting calculation time by **10x**.
-- **Proprietary Index Rebalancing**: Dynamic Volatility Control engine ($Target Vol = 10\%$) with turnover limits and component weight capping.
+- **Proprietary Index Rebalancing**: Dynamic Volatility Control engine (Target Vol = 10%) with turnover limits and component weight capping.
 
 ## 🚀 Quickstart
 ```bash
