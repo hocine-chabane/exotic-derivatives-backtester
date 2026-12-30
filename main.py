@@ -4,7 +4,7 @@ from src.pricers import BlackScholesPricer
 from src.rebalancer import IndexRebalanceEngine
 
 def run_demo():
-    print("=== Societe Generale CIB - Exotic Equity Derivatives Pricing & Rebalancing ===")
+    print("=== Exotic Equity Derivatives Pricing & Dynamic Rebalancing (Synthetic) ===")
     
     # 1. Autocallable Phoenix Structuring & Pricing Demo
     S0, K, T, r, sigma = 100.0, 100.0, 1.0, 0.03, 0.22

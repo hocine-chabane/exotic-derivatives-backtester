@@ -5,7 +5,7 @@
 
 Cross-desk backtesting and pricing engine built for exotic equity derivatives (Autocalls, Reverse Convertibles, Barrier Options) and automated proprietary index rebalancing algorithms.
 
-*Inspired by quantitative pricing and index structuring work at **Societe Generale Corporate and Investment Banking (SGCIB)**.*
+*Independent synthetic Python backtester for equity derivatives structuring and quantitative index rebalancing — uses purely synthetic data and public formulas.*
 
 ## 🌟 Key Features
 - **Exotic Products Pricer**: Fast Monte Carlo simulation engine for Phoenix Autocalls with early redemption observations and capital protection barriers.
